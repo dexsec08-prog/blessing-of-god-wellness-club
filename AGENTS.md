@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Landing page sections live in `src/components/site/`, composed in `src/routes/index.tsx`; menu items in `src/lib/menu-data.ts`. Why: one place to edit content.
+- WhatsApp links are built only via `buildWhatsAppLink` in `src/lib/whatsapp.ts`. Why: one source for the club number.
