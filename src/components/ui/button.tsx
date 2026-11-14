@@ -16,12 +16,17 @@ const buttonVariants = cva(
         secondary: "bg-secondary text-secondary-foreground shadow-sm hover:bg-secondary/80",
         ghost: "hover:bg-accent hover:text-accent-foreground",
         link: "text-primary underline-offset-4 hover:underline",
+        hero: "rounded-full bg-gradient-rose text-primary-foreground font-bold shadow-pop hover:-translate-y-0.5 hover:brightness-105 transition-all",
+        whatsapp: "rounded-full bg-whatsapp text-whatsapp-foreground font-bold shadow-soft hover:-translate-y-0.5 hover:brightness-105 transition-all",
+        soft: "rounded-full bg-card text-foreground font-bold border-2 border-burgundy shadow-badge hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-none transition-all",
+        chip: "rounded-full border-2 border-burgundy/20 bg-card text-foreground font-bold hover:border-primary data-[active=true]:bg-burgundy data-[active=true]:text-burgundy-foreground data-[active=true]:border-burgundy",
       },
       size: {
         default: "h-9 px-4 py-2",
         sm: "h-8 rounded-md px-3 text-xs",
         lg: "h-10 rounded-md px-8",
         icon: "h-9 w-9",
+        xl: "h-14 px-8 text-base [&_svg]:size-5",
       },
     },
     defaultVariants: {
